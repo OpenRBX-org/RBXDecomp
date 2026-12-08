@@ -4437,6 +4437,7 @@ address,type,symbol
 0x10257750,global,_GUID_Button
 0x10257760,global,_GUID_Key
 0x10257770,global,_GUID_POV
+0x10257784,global,??_7GWindow@G3D@@6B@
 0x10259598,global,__dist_code
 0x10259798,global,__length_code
 0x10259a30,global,_inflate_copyright
@@ -6750,6 +6751,7 @@ address,type,symbol
 0x10300248,global,?instance@StringTable@@1PAV1@A
 0x1030024c,global,?referenceCount@StringTable@@1HA
 0x10300250,global,?ROUNDS@@3HA
+0x10300254,global,?m_current@GWindow@G3D@@0PBV12@B
 0x103002a0,global,??_B?3??resize@?$Array@VRenderState@RenderDevice@G3D@@@G3D@@QAEXH_N@Z@53
 0x103002a8,global,??_B?3??resize@?$Array@VTextureArgs@TextureManager@G3D@@@G3D@@QAEXH_N@Z@53
 0x1030030c,global,??_B?3??resize@?$Array@PBX@G3D@@QAEXH_N@Z@53

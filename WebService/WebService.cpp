@@ -470,8 +470,9 @@ HRESULT __stdcall CWebService::CloseAllJobs()
 	try {
 		boost::mutex::scoped_lock lock(sync);
 
+		Jobs::iterator iter = jobs.begin();
 		Jobs::iterator end = jobs.end();
-		for (Jobs::iterator iter = jobs.begin(); iter != end; ++iter) {
+		for (; iter != end; ++iter) {
 			RBX::DataModel::closeDataModel(iter->second.dataModel, true);
 			RBX::StandardOut::singleton()->print(RBX::MESSAGE_INFO, "Closed Job %s", iter->first.c_str());
 		}

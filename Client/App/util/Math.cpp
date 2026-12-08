@@ -213,9 +213,9 @@ Matrix3 Math::snapToAxes(const Matrix3& align)
 			dots[a][i] = t;
 
 			if (fabs(t) > fabs(best)) {
-				tBest = i;
 				best = t;
 				aBest = a;
+				tBest = i;
 			}
 		}
 	}
@@ -237,8 +237,8 @@ Matrix3 Math::snapToAxes(const Matrix3& align)
 			for (int i = 0; i < 3; ++i) {
 				if (i != tBest && fabs(dots[a][i]) > fabs(second)) {
 					second = dots[a][i];
-					tSecond = i;
 					aSecond = a;
+					tSecond = i;
 				}
 			}
 		}
