@@ -308,7 +308,7 @@ void BodyThrust::computeForce(float dt, bool throttling)
 }
 
 // FUNCTION: WEBSERVICE 0x100ebb10
-// STUB: ROBLOX 0x0062abc0
+// FUNCTION: ROBLOX 0x0062abc0
 void Rocket::computeForce(float dt, bool throttling)
 {
 	if (active) {
